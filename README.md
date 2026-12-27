@@ -10,7 +10,7 @@ data engineering workflow.
 
 ## Architecture
 
-![Architecture](images/iot_sensor_data_pipeline.png)
+![Architecture](IoT_Sensor_Data_Pipeline.png)
 
 ## Technology Stack
 
@@ -40,3 +40,40 @@ data engineering workflow.
 - PostgreSQL connection
 - Temperature visualization
 - Humidity visualization
+
+## Key Outcomes
+
+Through this project, I gained practical experience in:
+
+- Cleaning, transforming and preprocessing data using Python and Pandas.
+- Designing relational database tables and constraints in PostgreSQL.
+- Connecting Python applications to PostgreSQL using SQLAlchemy.
+- Storing and querying time-series sensor data.
+- Building Grafana dashboards for temperature and humidity monitoring.
+- Understanding an end-to-end data engineering pipeline.
+
+**Project Deliverables:**
+
+- Processed sensor dataset containing 5,400 records.
+- PostgreSQL database with a structured sensor data table.
+- Grafana dashboard for historical temperature and humidity visualization.
+- Reproducible Python data preparation notebook.
+
+## Project Limitations
+
+The current implementation uses a **curated, pre-collected dataset** rather than a live connection to physical IoT sensors.
+
+Some limitations include:
+
+- Sensor IDs (`s1` and `s2`) are randomly assigned for demonstration purposes and do not represent verified physical sensor identities.
+- Data ingestion is currently performed manually from the prepared CSV dataset.
+- Grafana visualizes historical data rather than continuously streaming sensor readings.
+- Automated alerting have not yet been implemented in Grafana.
+
+## 👤 Author
+
+**Komail Butt**
+
+[LinkedIn](https://linkedin.com/in/komail-butt) · [Portfolio](https://komailbutt.github.io/)
+
+---
