@@ -1,6 +1,6 @@
 # IoT Sensor Data Pipeline & Monitoring
 
-An end-to-end IoT sensor data pipeline built using Python, Pandas, PostgreSQL and Grafana to process, store, analyse and visualize temperature and humidity readings.
+An end-to-end IoT sensor data (DHT-22) pipeline built using Python, Pandas, PostgreSQL and Grafana to process, store, analyse and visualize temperature and humidity readings.
 
 ## 🎯 Project Overview
 
@@ -60,7 +60,7 @@ Through this project, I gained practical experience in:
 
 ## Project Limitations
 
-The current implementation uses a **curated, pre-collected dataset** rather than a live connection to physical IoT sensors.
+The current implementation uses a **curated, pre-collected dataset** available at https://data.mendeley.com/datasets/pdsjz2wjw7/2 rather than a live connection to physical IoT sensors.
 
 Some limitations include:
 
