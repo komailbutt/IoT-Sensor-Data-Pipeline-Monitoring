@@ -60,7 +60,7 @@ Through this project, I gained practical experience in:
 
 ## Project Limitations
 
-The current implementation uses a **curated, pre-collected dataset** available at https://data.mendeley.com/datasets/pdsjz2wjw7/2 rather than a live connection to physical IoT sensors.
+The current implementation uses a **curated, pre-collected dataset** available at https://data.mendeley.com/datasets/pdsjz2wjw7/2 rather than a live connection to physical IoT sensors. My adjusted dataset file is present above with name dht_sensor_data.csv.
 
 Some limitations include:
 
